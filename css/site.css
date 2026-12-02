@@ -838,10 +838,6 @@ button {
     column-gap: 20px;
   }
 
-  .nav_book {
-    padding: 10px 18px;
-  }
-
   .nav_burger {
     display: block;
   }
