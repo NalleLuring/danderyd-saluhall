@@ -722,8 +722,19 @@ button {
   opacity: 0.6;
 }
 
+/* Samma storlekar som bannern på therollingbagels.com */
 .restaurant-banner_logo-cucina {
-  width: 105px;
+  width: 130px;
+}
+
+.restaurant-banner_logo-taameya img {
+  width: 109px;
+  height: auto;
+}
+
+.restaurant-banner_logo-bagels img {
+  width: 87px;
+  height: auto;
 }
 
 /* ---------- Intoningar ----------
@@ -979,5 +990,17 @@ button {
 
   .restaurant-banner_logos {
     column-gap: 28px;
+  }
+
+  .restaurant-banner_logo-cucina {
+    width: 104px;
+  }
+
+  .restaurant-banner_logo-taameya img {
+    width: 90px;
+  }
+
+  .restaurant-banner_logo-bagels img {
+    width: 70px;
   }
 }
