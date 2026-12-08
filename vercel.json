@@ -9,6 +9,28 @@
   ],
   "routes": [
     {
+      "src": "/images/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=604800"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(css|js)/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=86400"
+      },
+      "continue": true
+    },
+    {
+      "src": "/favicon.ico",
+      "dest": "/images/favicon.png"
+    },
+    {
+      "src": "/apple-touch-icon(-precomposed)?\\.png",
+      "dest": "/images/webclip.png"
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }
