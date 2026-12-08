@@ -1,0 +1,17 @@
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: AhrefsSiteAudit
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: SemrushBot-SA
+Disallow: /
+
+User-agent: *
+Disallow: /style-guide
+Disallow: /401
+
+Sitemap: https://www.danderydssaluhall.se/sitemap.xml
