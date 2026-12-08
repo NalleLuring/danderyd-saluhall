@@ -23,6 +23,13 @@
       "continue": true
     },
     {
+      "src": "/(favicon\\.ico|apple-touch-icon(-precomposed)?\\.png)",
+      "headers": {
+        "Cache-Control": "public, max-age=604800"
+      },
+      "continue": true
+    },
+    {
       "src": "/favicon.ico",
       "dest": "/images/favicon.png"
     },
