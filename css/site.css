@@ -625,6 +625,13 @@ button {
   row-gap: 28px;
 }
 
+/* Beställ och Boka bord bredvid varandra, under varandra om det blir trångt */
+.restaurant_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 /* ---------- Catering ---------- */
 
 .packages_item {
