@@ -23,10 +23,10 @@
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
-  <link href="css/site.css?v=10" rel="stylesheet">
+  <link href="css/site.css?v=11" rel="stylesheet">
   <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
   <link href="images/webclip.png" rel="apple-touch-icon">
-  <script src="js/site.js?v=4" defer></script>
+  <script src="js/site.js?v=5" defer></script>
 </head>
 <body>
   <header class="nav">
@@ -38,23 +38,25 @@
 
       <nav class="nav_links" aria-label="Sidans delar">
         <a href="#matkassar" class="nav_link">Matkassar</a>
-        <a href="#restaurang" class="nav_link">Restaurang</a>
+        <div class="nav_menu">
+          <button type="button" class="nav_link-button nav_menu-button" aria-expanded="false" aria-controls="restaurang-dropdown" data-dropdown-toggle>
+            <span class="nav_link">Restaurang</span>
+            <img src="images/v2/chevron.svg" alt="" width="10" height="6" class="nav_chevron">
+          </button>
+          <div class="nav_dropdown" id="restaurang-dropdown" hidden>
+            <a href="#restaurang" class="nav_dropdown-link">Restaurangen</a>
+            <a href="documents/lunchmeny.pdf" target="_blank" rel="noopener" class="nav_dropdown-link">Lunchmeny</a>
+            <a href="documents/middagsmeny.pdf" target="_blank" rel="noopener" class="nav_dropdown-link">Middagsmeny</a>
+            <a href="https://order.baemingo.se/?s=npi-ab#/" target="_blank" rel="noopener" class="nav_dropdown-link">Beställ</a>
+          </div>
+        </div>
         <a href="#catering" class="nav_link">Catering</a>
         <a href="#fest" class="nav_link">Fest</a>
         <a href="#hitta-hit" class="nav_link">Hitta hit</a>
       </nav>
 
       <div class="nav_right">
-        <div class="nav_menu">
-          <button type="button" class="button is-outline nav_menu-button" aria-expanded="false" aria-controls="meny-dropdown" data-dropdown-toggle>
-            Meny
-            <img src="images/v2/chevron.svg" alt="" width="10" height="6" class="nav_chevron">
-          </button>
-          <div class="nav_dropdown" id="meny-dropdown" hidden>
-            <a href="documents/lunchmeny.pdf" target="_blank" rel="noopener" class="nav_dropdown-link">Lunchmeny</a>
-            <a href="documents/middagsmeny.pdf" target="_blank" rel="noopener" class="nav_dropdown-link">Middagsmeny</a>
-          </div>
-        </div>
+        <a href="https://widget.thefork.com/d2946d65-6e6e-40c9-9a26-7c7ebcb9a82f" target="_blank" rel="noopener" class="button nav_cta">Boka bord</a>
         <button type="button" class="nav_burger" aria-expanded="false" aria-controls="mobilmeny" aria-label="Öppna meny" data-mobile-toggle>
           <span class="nav_burger-bar"></span>
           <span class="nav_burger-bar"></span>
@@ -72,6 +74,7 @@
         <a href="#hitta-hit" class="mobile-menu_link">Hitta hit <span aria-hidden="true">→</span></a>
         <a href="documents/lunchmeny.pdf" target="_blank" rel="noopener" class="mobile-menu_link">Lunchmeny <span aria-hidden="true">→</span></a>
         <a href="documents/middagsmeny.pdf" target="_blank" rel="noopener" class="mobile-menu_link">Middagsmeny <span aria-hidden="true">→</span></a>
+        <a href="https://order.baemingo.se/?s=npi-ab#/" target="_blank" rel="noopener" class="mobile-menu_link">Beställ <span aria-hidden="true">→</span></a>
       </nav>
       <div class="mobile-menu_contact">
         <a href="mailto:hello@danderydssaluhall.se" class="text-link">hello@danderydssaluhall.se</a>

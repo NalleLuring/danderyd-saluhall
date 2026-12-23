@@ -1,4 +1,4 @@
-// Intoningar, meny-dropdown (desktop) och mobilmeny
+// Intoningar, dropdownen under Restaurang (desktop) och mobilmeny
 
 (function () {
   var root = document.documentElement;
@@ -88,11 +88,11 @@
     return el.classList.contains('is-open');
   }
 
-  // ---------- Meny-dropdown ----------
+  // ---------- Dropdownen under Restaurang ----------
 
   var menu = document.querySelector('.nav_menu');
-  var dropdownToggle = document.querySelector('[data-dropdown-toggle]');
-  var dropdown = document.getElementById('meny-dropdown');
+  var dropdownToggle = menu.querySelector('[data-dropdown-toggle]');
+  var dropdown = document.getElementById(dropdownToggle.getAttribute('aria-controls'));
 
   function setDropdown(open) {
     dropdownToggle.setAttribute('aria-expanded', String(open));
