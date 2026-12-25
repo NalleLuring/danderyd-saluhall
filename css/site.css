@@ -877,7 +877,7 @@ button {
   }
 
   .nav_right {
-    column-gap: 20px;
+    column-gap: 10px;
   }
 
   .nav_cta {
@@ -886,6 +886,7 @@ button {
 
   .nav_burger {
     display: block;
+    margin-left: 10px;
   }
 
   html {
@@ -930,6 +931,22 @@ button {
   :root {
     --gutter: 20px;
     --section-y: 56px;
+  }
+
+  .nav_inner {
+    column-gap: 16px;
+  }
+
+  .nav_right {
+    column-gap: 8px;
+  }
+
+  .nav_cta {
+    padding: 10px 14px;
+  }
+
+  .nav_burger {
+    margin-left: 8px;
   }
 
   .hero {
@@ -1037,5 +1054,25 @@ button {
 
   .restaurant-banner_logo-bagels img {
     width: 70px;
+  }
+}
+
+/* De smalaste telefonerna: knapparna i sidhuvudet krymper så att allt ryms på en rad */
+@media screen and (max-width: 359px) {
+  .nav_inner {
+    column-gap: 12px;
+  }
+
+  .nav_right {
+    column-gap: 6px;
+  }
+
+  .nav_cta {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .nav_burger {
+    margin-left: 6px;
   }
 }
